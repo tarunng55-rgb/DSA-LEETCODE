@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0189-rotate-array](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/0198-house-robber) |
+| [0238-product-of-array-except-self](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/0238-product-of-array-except-self) |
 | [1480-running-sum-of-1d-array](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/1672-richest-customer-wealth) |
 | [1920-build-array-from-permutation](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/1920-build-array-from-permutation) |
@@ -47,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0238-product-of-array-except-self](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/0238-product-of-array-except-self) |
 | [1480-running-sum-of-1d-array](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/1480-running-sum-of-1d-array) |
 ## Matrix
 |  |
