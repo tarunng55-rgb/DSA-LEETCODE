@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/0007-reverse-integer) |
 | [0012-integer-to-roman](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/0012-integer-to-roman) |
+| [0050-powx-n](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/0050-powx-n) |
 | [0258-add-digits](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/0258-add-digits) |
 | [1688-count-of-matches-in-tournament](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/1688-count-of-matches-in-tournament) |
 | [2769-find-the-maximum-achievable-number](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/2769-find-the-maximum-achievable-number) |
@@ -56,4 +57,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0012-integer-to-roman](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/0012-integer-to-roman) |
+## Recursion
+|  |
+| ------- |
+| [0050-powx-n](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/0050-powx-n) |
 <!---LeetCode Topics End-->
