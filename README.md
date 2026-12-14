@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [1480-running-sum-of-1d-array](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/1480-running-sum-of-1d-array) |
 | [1929-concatenation-of-array](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/1929-concatenation-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/2011-final-value-of-variable-after-performing-operations) |
 ## String
@@ -28,4 +29,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1108-defanging-an-ip-address](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/1108-defanging-an-ip-address) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/2011-final-value-of-variable-after-performing-operations) |
+## Prefix Sum
+|  |
+| ------- |
+| [1480-running-sum-of-1d-array](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/1480-running-sum-of-1d-array) |
 <!---LeetCode Topics End-->
