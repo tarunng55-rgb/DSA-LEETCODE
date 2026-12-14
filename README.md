@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0012-integer-to-roman](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/0012-integer-to-roman) |
 | [0151-reverse-words-in-a-string](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/0151-reverse-words-in-a-string) |
+| [0242-valid-anagram](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/0344-reverse-string) |
 | [0412-fizz-buzz](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/0412-fizz-buzz) |
 | [0709-to-lower-case](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/0709-to-lower-case) |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0012-integer-to-roman](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/0012-integer-to-roman) |
+| [0242-valid-anagram](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/0242-valid-anagram) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0771-jewels-and-stones](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/0771-jewels-and-stones) |
 ## Recursion
@@ -107,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/0075-sort-colors) |
+| [0242-valid-anagram](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/0242-valid-anagram) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/0442-find-all-duplicates-in-an-array) |
 ## Quicksort
 |  |
