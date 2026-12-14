@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/0050-powx-n) |
 | [0189-rotate-array](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/0189-rotate-array) |
 | [0258-add-digits](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/0258-add-digits) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1688-count-of-matches-in-tournament](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/1688-count-of-matches-in-tournament) |
 | [2769-find-the-maximum-achievable-number](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/2769-find-the-maximum-achievable-number) |
 ## Simulation
@@ -100,4 +101,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/0075-sort-colors) |
+## Bit Manipulation
+|  |
+| ------- |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 <!---LeetCode Topics End-->
