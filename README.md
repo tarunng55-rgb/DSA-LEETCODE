@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/0007-reverse-integer) |
+| [0012-integer-to-roman](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/0012-integer-to-roman) |
 | [0258-add-digits](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/0258-add-digits) |
 | [1688-count-of-matches-in-tournament](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/1688-count-of-matches-in-tournament) |
 | [2769-find-the-maximum-achievable-number](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/2769-find-the-maximum-achievable-number) |
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/0012-integer-to-roman) |
 | [1108-defanging-an-ip-address](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/1108-defanging-an-ip-address) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/2011-final-value-of-variable-after-performing-operations) |
 ## Prefix Sum
@@ -50,4 +52,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/0011-container-with-most-water) |
+## Hash Table
+|  |
+| ------- |
+| [0012-integer-to-roman](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/0012-integer-to-roman) |
 <!---LeetCode Topics End-->
