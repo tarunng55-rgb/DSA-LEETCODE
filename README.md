@@ -4,10 +4,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/0258-add-digits) |
 | [1688-count-of-matches-in-tournament](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/1688-count-of-matches-in-tournament) |
 | [2769-find-the-maximum-achievable-number](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/2769-find-the-maximum-achievable-number) |
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/0258-add-digits) |
 | [1688-count-of-matches-in-tournament](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/1688-count-of-matches-in-tournament) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
